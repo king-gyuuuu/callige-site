@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>콜리지 Callige · 대학생을 위한 인맥·교류 앱</title>
+  <meta name="description" content="콜리지는 학교 인증을 거친 대학생끼리 커뮤니티, 랜덤 매칭, 음성 통화로 학교 안팎의 인맥을 넓히는 앱입니다.">
+  <meta property="og:title" content="콜리지 Callige">
+  <meta property="og:description" content="대학생을 위한 인맥·교류 앱. 2027년 iOS·Android 출시 예정.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://callige.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <style>
+    :root {
+      --primary: #5263A6;
+      --primary-soft: #EEF1FA;
+      --ink: #35437B;
+      --navy: #202842;
+      --text: #252A34;
+      --text-2: #3E4653;
+      --meta: #6B717D;
+      --border: #DCE2EE;
+      --surface: #F6F7FA;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.6;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--primary); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    header.top { border-bottom: 1px solid var(--border); }
+    header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--navy); text-decoration: none; }
+    .brand img { width: 30px; height: 30px; }
+    .brand small { font-weight: 600; font-size: 14px; color: var(--meta); }
+    nav.top a { color: var(--text-2); text-decoration: none; font-size: 15px; margin-left: 20px; }
+    nav.top a:hover { color: var(--primary); }
+
+    .hero { background: linear-gradient(180deg, var(--primary-soft) 0%, #fff 100%); }
+    .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 32px; align-items: center; padding-top: 72px; padding-bottom: 56px; }
+    .badge { display: inline-block; background: #fff; color: var(--ink); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+    h1 { font-size: 44px; line-height: 1.25; margin: 18px 0 16px; color: var(--navy); letter-spacing: -0.02em; }
+    h1 em { font-style: normal; color: var(--primary); }
+    .lead { font-size: 18px; color: var(--text-2); margin: 0 0 28px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 16px; text-decoration: none; }
+    .btn.primary { background: var(--primary); color: #fff; }
+    .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--border); }
+    .hero img { width: 100%; height: auto; display: block; }
+
+    section.features { padding: 64px 0; }
+    section h2 { font-size: 28px; color: var(--navy); margin: 0 0 8px; letter-spacing: -0.01em; }
+    section .sub { color: var(--meta); margin: 0 0 32px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
+    .card .icon { width: 44px; height: 44px; border-radius: 12px; background: var(--primary-soft); color: var(--primary); display: grid; place-items: center; font-size: 22px; margin-bottom: 14px; }
+    .card h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); }
+    .card p { margin: 0; color: var(--text-2); font-size: 15px; }
+
+    section.trust { background: var(--navy); color: #E3E7F1; padding: 56px 0; }
+    section.trust h2 { color: #fff; }
+    section.trust ul { margin: 0; padding-left: 20px; }
+    section.trust li { margin: 6px 0; }
+
+    footer { padding: 40px 0 56px; color: var(--meta); font-size: 14px; border-top: 1px solid var(--border); }
+    footer .links { margin-bottom: 18px; }
+    footer .links a { color: var(--text-2); font-weight: 600; margin-right: 18px; text-decoration: none; }
+    footer .links a:hover { color: var(--primary); }
+    footer dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 0 0 16px; }
+    footer dt { color: var(--text-2); font-weight: 600; }
+    footer dd { margin: 0; }
+
+    @media (max-width: 820px) {
+      .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; }
+      .hero img { max-width: 460px; margin: 0 auto; }
+      h1 { font-size: 34px; }
+      .grid { grid-template-columns: 1fr; }
+      nav.top { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="assets/favicon.svg" alt=""> 콜리지 <small>Callige</small></a>
+      <nav class="top">
+        <a href="#features">소개</a>
+        <a href="https://callige.expo.app/privacy">개인정보 처리방침</a>
+        <a href="#contact">문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="badge">2027년 iOS · Android 출시 예정</span>
+          <h1>대학 생활의 인연을<br><em>학교 밖까지</em> 넓혀요</h1>
+          <p class="lead">콜리지는 학교 인증을 거친 대학생끼리 커뮤니티와 랜덤 매칭, 음성 통화로 새로운 친구와 선후배를 만나는 앱이에요.</p>
+          <div class="cta">
+            <a class="btn primary" href="#features">더 알아보기</a>
+            <a class="btn ghost" href="mailto:privacy@callige.com">문의하기</a>
+          </div>
+        </div>
+        <img src="assets/campus-friends.png" width="990" height="660" alt="전화기와 펜을 든 두 대학생 친구 일러스트">
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="wrap">
+        <h2>콜리지에서 할 수 있는 것</h2>
+        <p class="sub">한국 소재 대학의 만 19세 이상 학생·졸업생을 위한 서비스예요.</p>
+        <div class="grid">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎓</div>
+            <h3>학교 인증 커뮤니티</h3>
+            <p>학교 소속을 확인한 사람만 글을 쓰고 이야기를 나눠요. 게시물은 외부 검색에 노출되지 않아요.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎲</div>
+            <h3>조건 기반 랜덤 매칭</h3>
+            <p>원하는 조건을 고르면 새로운 사람과 연결돼요. 인기 순위나 외모 위주 추천은 없어요.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">📞</div>
+            <h3>음성 통화와 채팅</h3>
+            <p>매칭된 상대와 앱 안에서 바로 통화하거나 채팅해요. 전화번호를 주고받을 필요가 없어요.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="wrap">
+        <h2>안전하게 만나도록</h2>
+        <ul>
+          <li>성인 확인과 학교 소속 확인을 따로 거쳐요. 실명은 다른 사용자에게 공개되지 않아요.</li>
+          <li>신고와 문의는 사람이 직접 확인하고 처리해요.</li>
+          <li>개인정보는 <a href="https://callige.expo.app/privacy" style="color:#fff">개인정보 처리방침</a>에 따라 필요한 만큼만 보관해요.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="links">
+        <a href="https://callige.expo.app/privacy">개인정보 처리방침</a>
+        <a href="mailto:privacy@callige.com">privacy@callige.com</a>
+      </div>
+      <dl>
+        <dt>상호</dt><dd>콜리지 (Callige)</dd>
+        <dt>대표</dt><dd>이태호</dd>
+        <dt>사업자등록번호</dt><dd>110-41-92775</dd>
+        <dt>주소</dt><dd>전남광주통합특별시 순천시 석현길 29, 2층 204호</dd>
+        <dt>문의</dt><dd><a href="mailto:privacy@callige.com">privacy@callige.com</a></dd>
+      </dl>
+      <p>© 2026 Callige. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
